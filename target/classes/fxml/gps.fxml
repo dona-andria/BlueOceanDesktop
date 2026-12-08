@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.GPSController">
+    <top>
+        <HBox styleClass="navbar" alignment="CENTER_LEFT" spacing="12">
+            <Label text="BlueOcean" styleClass="navbar-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Retour" styleClass="nav-btn"
+                    onAction="#retourDashboard"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="20" style="-fx-padding:24;">
+            <Label text="Suivi GPS" styleClass="titre"/>
+            <Label text="Enregistrez votre position manuellement"
+                   style="-fx-text-fill:#666;"/>
+
+            <VBox styleClass="card" spacing="12">
+                <Label text="Entrez vos coordonnees" styleClass="sous-titre"/>
+                <HBox spacing="12">
+                    <VBox spacing="6" HBox.hgrow="ALWAYS">
+                        <Label text="Latitude" style="-fx-font-size:12px;"/>
+                        <TextField fx:id="latField"
+                                   promptText="Ex: -18.9137"/>
+                    </VBox>
+                    <VBox spacing="6" HBox.hgrow="ALWAYS">
+                        <Label text="Longitude" style="-fx-font-size:12px;"/>
+                        <TextField fx:id="lngField"
+                                   promptText="Ex: 47.5361"/>
+                    </VBox>
+                    <VBox spacing="6">
+                        <Label text="Bateau" style="-fx-font-size:12px;"/>
+                        <ComboBox fx:id="bateauCombo"
+                                  promptText="Choisir"/>
+                    </VBox>
+                </HBox>
+                <HBox spacing="12" alignment="CENTER_LEFT">
+                    <Button text="Envoyer la position"
+                            styleClass="btn-primary"
+                            onAction="#envoyerPosition"/>
+                    <Label fx:id="msgLabel" text=""/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

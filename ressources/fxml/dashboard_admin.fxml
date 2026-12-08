@@ -9,8 +9,6 @@
         <HBox styleClass="navbar" alignment="CENTER_LEFT" spacing="12">
             <Label text="🌊 BlueOcean — Admin" styleClass="navbar-title"/>
             <Region HBox.hgrow="ALWAYS"/>
-            <Button text="👥 Utilisateurs" styleClass="nav-btn"
-                    onAction="#allerUtilisateurs"/>
             <Button text="🐟 Captures"    styleClass="nav-btn"
                     onAction="#allerCaptures"/>
             <Button text="📍 GPS"         styleClass="nav-btn"
